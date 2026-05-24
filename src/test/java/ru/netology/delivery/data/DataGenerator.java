@@ -13,7 +13,7 @@ public class DataGenerator {
     }
 
     public static String generateDate(int shift) {
-        return LocalDate.now().plusDays(shift).format(DateTimeFormatter.ofPattern("dd/MM/yyyy"));
+        return LocalDate.now().plusDays(shift).format(DateTimeFormatter.ofPattern("dd.MM.yyyy"));
     }
 
     public static String generateCity(Faker faker) {
@@ -27,7 +27,7 @@ public class DataGenerator {
     }
 
     public static String generateName(Faker faker) {
-        return faker.name().lastName()+ " " + faker.name().firstName();
+        return faker.name().lastName() + " " + faker.name().firstName();
     }
 
     public static String generatePhone(Faker faker) {
